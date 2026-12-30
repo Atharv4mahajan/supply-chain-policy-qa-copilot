@@ -1,0 +1,272 @@
+[
+  {
+    "id": "1.1",
+    "question": "Who owns the procurement policy?",
+    "reference": "Procurement owns the policy and maintains its approved version.",
+    "page": 1
+  },
+  {
+    "id": "1.2",
+    "question": "Who approves general policy exceptions?",
+    "reference": "The Procurement Manager approves general policy exceptions unless a section specifies another approver.",
+    "page": 1
+  },
+  {
+    "id": "1.3",
+    "question": "Which purchases does the policy cover?",
+    "reference": "This policy covers component purchases for Northstar Manufacturing.",
+    "page": 1
+  },
+  {
+    "id": "1.4",
+    "question": "How often is the policy reviewed?",
+    "reference": "The Procurement Director reviews the policy every 12 months.",
+    "page": 1
+  },
+  {
+    "id": "2.1",
+    "question": "When must suppliers report a likely delay?",
+    "reference": "Suppliers must notify Procurement within 2 business days of becoming aware of a likely delay.",
+    "page": 2
+  },
+  {
+    "id": "2.2",
+    "question": "What happens if a delay exceeds 10 calendar days?",
+    "reference": "The buyer must request a written recovery plan and review approved alternative suppliers.",
+    "page": 2
+  },
+  {
+    "id": "2.3",
+    "question": "Who approves partial deliveries?",
+    "reference": "The Inventory Planner must approve partial deliveries in writing before dispatch.",
+    "page": 2
+  },
+  {
+    "id": "2.4",
+    "question": "What is recorded for a partial delivery?",
+    "reference": "The buyer must record the approved quantity and revised delivery date on the purchase order.",
+    "page": 2
+  },
+  {
+    "id": "3.1",
+    "question": "What are standard payment terms?",
+    "reference": "Standard payment terms are net 30 calendar days after receipt of a valid invoice and acceptance of the goods. Both conditions must be met.",
+    "page": 3
+  },
+  {
+    "id": "3.2",
+    "question": "Who approves payment-term exceptions?",
+    "reference": "Payment-term exceptions require written approval from the Finance Controller.",
+    "page": 3
+  },
+  {
+    "id": "3.3",
+    "question": "What happens to a disputed invoice?",
+    "reference": "Accounts Payable must place a disputed invoice on hold and notify the buyer within 3 business days of identifying the discrepancy.",
+    "page": 3
+  },
+  {
+    "id": "3.4",
+    "question": "When can an invoice hold be removed?",
+    "reference": "The hold remains until the discrepancy is resolved and the invoice is validated.",
+    "page": 3
+  },
+  {
+    "id": "4.1",
+    "question": "Who approves a USD 8,000 purchase?",
+    "reference": "Purchases up to and including USD 10,000 require buyer approval.",
+    "page": 4
+  },
+  {
+    "id": "4.2",
+    "question": "Who approves a USD 25,000 purchase?",
+    "reference": "Purchases above USD 10,000 and up to USD 50,000 require Procurement Manager approval.",
+    "page": 4
+  },
+  {
+    "id": "4.3",
+    "question": "Who approves a USD 60,000 purchase?",
+    "reference": "Purchases above USD 50,000 require Procurement Director approval.",
+    "page": 4
+  },
+  {
+    "id": "4.4",
+    "question": "When must purchase approval be recorded?",
+    "reference": "Approval must be recorded before issuing the purchase order.",
+    "page": 4
+  },
+  {
+    "id": "5.1",
+    "question": "Who approves cancellation before dispatch?",
+    "reference": "A buyer may request cancellation before dispatch. Written approval from the Procurement Manager is required.",
+    "page": 5
+  },
+  {
+    "id": "5.2",
+    "question": "Can an order be cancelled after dispatch?",
+    "reference": "After dispatch, cancellation requires a negotiated agreement with the supplier and Procurement Manager approval.",
+    "page": 5
+  },
+  {
+    "id": "5.3",
+    "question": "Who approves a quantity increase above 20 percent?",
+    "reference": "A quantity increase above 20 percent requires Procurement Manager approval before the revised order is sent.",
+    "page": 5
+  },
+  {
+    "id": "5.4",
+    "question": "How are approved order changes recorded?",
+    "reference": "The buyer must record the reason and approval reference in the purchase order change log.",
+    "page": 5
+  },
+  {
+    "id": "6.1",
+    "question": "Which suppliers may receive purchase orders?",
+    "reference": "Only suppliers on the Approved Supplier List may receive a purchase order.",
+    "page": 6
+  },
+  {
+    "id": "6.2",
+    "question": "How is an unlisted supplier approved?",
+    "reference": "An unlisted supplier requires a qualification review and written approval from the Procurement Director before an order is issued.",
+    "page": 6
+  },
+  {
+    "id": "6.3",
+    "question": "Who maintains the Approved Supplier List?",
+    "reference": "Supplier Operations maintains the Approved Supplier List.",
+    "page": 6
+  },
+  {
+    "id": "6.4",
+    "question": "When are approved suppliers reviewed?",
+    "reference": "Supplier Operations reviews approved suppliers every 12 months.",
+    "page": 6
+  },
+  {
+    "id": "7.1",
+    "question": "Who checks incoming component quantities?",
+    "reference": "The Receiving Team checks delivered quantities against the purchase order.",
+    "page": 7
+  },
+  {
+    "id": "7.2",
+    "question": "What happens to rejected components?",
+    "reference": "The Quality Team must quarantine rejected components pending disposition.",
+    "page": 7
+  },
+  {
+    "id": "7.3",
+    "question": "When must receiving discrepancies be reported?",
+    "reference": "The Receiving Team must report quantity discrepancies to the buyer within 1 business day of receipt.",
+    "page": 7
+  },
+  {
+    "id": "7.4",
+    "question": "Who authorizes release from quality quarantine?",
+    "reference": "The Quality Manager must authorize release from quality quarantine.",
+    "page": 7
+  },
+  {
+    "id": "8.1",
+    "question": "Who approves expedited freight above USD 2,000?",
+    "reference": "Expedited freight costs above USD 2,000 require Logistics Manager approval.",
+    "page": 8
+  },
+  {
+    "id": "8.2",
+    "question": "When should a buyer request a freight estimate?",
+    "reference": "The buyer must request a freight estimate before committing to expedited shipping.",
+    "page": 8
+  },
+  {
+    "id": "8.3",
+    "question": "Who confirms revised shipment dates?",
+    "reference": "The supplier must confirm revised shipment dates to the buyer in writing.",
+    "page": 8
+  },
+  {
+    "id": "8.4",
+    "question": "What is required for a freight claim?",
+    "reference": "Logistics must retain the delivery receipt and damage photographs for a freight claim.",
+    "page": 8
+  },
+  {
+    "id": "9.1",
+    "question": "How long must procurement records be retained?",
+    "reference": "Procurement must retain purchase orders, approvals and supplier correspondence for 7 years after purchase order closure.",
+    "page": 9
+  },
+  {
+    "id": "9.2",
+    "question": "Who maintains procurement records?",
+    "reference": "The Procurement Manager is responsible for maintaining procurement records.",
+    "page": 9
+  },
+  {
+    "id": "9.3",
+    "question": "Who may authorize early record disposal?",
+    "reference": "Early record disposal requires written approval from the Records Officer.",
+    "page": 9
+  },
+  {
+    "id": "9.4",
+    "question": "How quickly must audit evidence be supplied?",
+    "reference": "Procurement must provide requested audit evidence within 5 business days.",
+    "page": 9
+  },
+  {
+    "id": "10.1",
+    "question": "When must a critical stockout risk be escalated?",
+    "reference": "The buyer must escalate a critical stockout risk to the Supply Chain Manager within 1 business day of identification.",
+    "page": 10
+  },
+  {
+    "id": "10.2",
+    "question": "Who approves emergency sourcing?",
+    "reference": "Emergency sourcing requires written approval from the Procurement Director.",
+    "page": 10
+  },
+  {
+    "id": "10.3",
+    "question": "What must an emergency sourcing request contain?",
+    "reference": "An emergency sourcing request must include the business justification, supplier and estimated cost.",
+    "page": 10
+  },
+  {
+    "id": "10.4",
+    "question": "Who resolves a disputed policy interpretation?",
+    "reference": "The Procurement Director resolves disputed policy interpretations after consulting Finance when payment terms are involved.",
+    "page": 10
+  },
+  {
+    "id": "unknown.1",
+    "question": "What is Northstar's annual revenue?",
+    "reference": "The policy does not specify this information.",
+    "page": null
+  },
+  {
+    "id": "unknown.2",
+    "question": "What is the employee salary policy?",
+    "reference": "The policy does not specify this information.",
+    "page": null
+  },
+  {
+    "id": "unknown.3",
+    "question": "What interest rate applies to late payments?",
+    "reference": "The policy does not specify this information.",
+    "page": null
+  },
+  {
+    "id": "unknown.4",
+    "question": "Which ERP vendor does Northstar use?",
+    "reference": "The policy does not specify this information.",
+    "page": null
+  },
+  {
+    "id": "unknown.5",
+    "question": "What is the supplier insurance coverage limit?",
+    "reference": "The policy does not specify this information.",
+    "page": null
+  }
+]
