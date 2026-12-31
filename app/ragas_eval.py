@@ -13,7 +13,7 @@ from langchain_chroma import Chroma
 from app.chunker import chunk_text
 from app.embeddings import DB_PATH, get_embeddings
 from app.rag import generate_answer
-from app.llm import get_llm
+from app.llm import get_judge_llm, get_judge_model_name
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -84,8 +84,11 @@ def score(limit):
     from ragas.metrics import Faithfulness, LLMContextPrecisionWithReference, LLMContextRecall
     from ragas.run_config import RunConfig
 
+    import re
+    judge_name = re.sub(r"[^a-zA-Z0-9_.-]+", "_", get_judge_model_name())
+    score_out = OUT / ("judge_" + judge_name)
     rows = json.loads((OUT / "samples.json").read_text(encoding="utf-8"))
-    judge = LangchainLLMWrapper(get_llm(), run_config=RunConfig(timeout=180, max_retries=3, max_workers=1))
+    judge = LangchainLLMWrapper(get_judge_llm(), run_config=RunConfig(timeout=180, max_retries=3, max_workers=1))
     metrics = {
         "faithfulness": Faithfulness(llm=judge),
         "context_precision": LLMContextPrecisionWithReference(llm=judge),
@@ -110,21 +113,21 @@ def score(limit):
                     result[name] = None
                     result[name + "_error"] = f"{type(exc).__name__}: {exc}"
         output.append(result)
-        save(OUT / "scores.json", output)
+        save(score_out / "scores.json", output)
         print(f"Scored {len(output)}: {result['id']}", flush=True)
     summary = {}
     for name in metrics:
         values = [r[name] for r in output if isinstance(r.get(name), (float, int))]
         summary[name] = {"mean": round(sum(values) / len(values), 4) if values else None,
                          "scored": len(values), "missing": len(output) - len(values)}
-    save(OUT / "summary.json", summary)
+    save(score_out / "summary.json", summary)
     fields = sorted({key for row in output for key in row})
-    with (OUT / "scores.csv").open("w", encoding="utf-8-sig", newline="") as f:
+    with (score_out / "scores.csv").open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         writer.writerows(output)
     print(json.dumps(summary, indent=2))
-    print(f"Reports saved in {OUT}")
+    print(f"Reports saved in {score_out}")
 
 
 def main():
