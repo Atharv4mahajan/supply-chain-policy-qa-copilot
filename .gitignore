@@ -10,3 +10,6 @@ data/chroma_db/
 evaluation_results/
 *.log
 
+
+models/
+
