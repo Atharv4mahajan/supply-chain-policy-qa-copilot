@@ -13,7 +13,7 @@ def get_llm():
 def get_judge_model_name():
     import os
     load_dotenv()
-    return os.getenv("RAGAS_JUDGE_MODEL", "llama-3.1-8b-instant")
+    return os.getenv("RAGAS_JUDGE_MODEL", "qwen/qwen3.8-27b")
 
 
 @lru_cache

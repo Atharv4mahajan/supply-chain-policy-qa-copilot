@@ -113,7 +113,7 @@ def ask(body: Question):
         response = httpx.post(
             "https://api.groq.com/openai/v1/chat/completions",
             headers={"Authorization": f"Bearer {groq_key}"},
-            json={"model": os.getenv("GROQ_MODEL", "llama-3.1-8b-instant"),
+            json={"model": os.getenv("GROQ_MODEL", "qwen/qwen3.8-27b"),
                   "messages": messages, "temperature": 0},
             timeout=90,
         )
