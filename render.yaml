@@ -14,4 +14,4 @@ services:
       - key: COPILOT_API_KEY
         sync: false
       - key: GROQ_MODEL
-        value: openai/gpt-oss-20b
+        value: llama-3.1-8b-instant
